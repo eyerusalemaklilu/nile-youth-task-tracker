@@ -258,4 +258,5 @@ css.textContent='.pl-goal{margin-bottom:10px}.pl-goal>summary{cursor:pointer;pad
 +'.pl-cmt{margin:8px 0 0 10px;padding-left:10px;border-left:2px solid var(--line);font-size:14px}'
 +'dialog#dPlan{width:min(760px,calc(100vw - 20px))}';
 document.head.append(css);
+window.ENYN_PLAN={planRow,openPlan,bucket};
 })();
