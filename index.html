@@ -2248,5 +2248,6 @@ setInterval(()=>{ if(S.stage==='app'&&!document.hidden) render(); }, 10*60*1000)
 document.addEventListener('visibilitychange',()=>{ if(!document.hidden&&S.stage==='app'&&Date.now()-lastFull>5*60*1000) reload(TABLES); });
 setInterval(()=>{ if(S.stage==='app'&&!document.hidden&&!rtOk&&Date.now()-lastFull>2*60*1000) reload(TABLES); }, 60*1000);
 </script>
+<script src="plan.js"></script>
 </body>
 </html>
